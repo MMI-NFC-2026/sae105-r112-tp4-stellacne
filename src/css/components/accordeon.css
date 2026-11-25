@@ -67,4 +67,8 @@
   transition: transform 0.6s;
 }
 
+.accordeon > details[open] > summary::after {
+  transform: rotate(90deg);
+}
+
 
