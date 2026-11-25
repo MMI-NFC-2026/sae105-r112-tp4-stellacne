@@ -37,3 +37,8 @@
   padding: 1rem;
 }
 
+.accordeon > details {
+  transition: width 0.6s;
+}
+
+
