@@ -22,3 +22,10 @@
   height: 150px;
   object-fit: cover;
 }
+
+.accordeon > details[open] {
+  width: calc(100px + 20rem);
+  background: #f4fbf8;
+  border-color: #0a7;
+}
+
