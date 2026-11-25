@@ -9,3 +9,9 @@
   overflow: hidden;
   border: 1px solid #ccc;
 }
+
+.accordeon > details > summary {
+  flex: 0 0 100px;
+  position: relative;
+  cursor: pointer;
+}
