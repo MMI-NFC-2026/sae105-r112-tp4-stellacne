@@ -15,3 +15,10 @@
   position: relative;
   cursor: pointer;
 }
+
+.accordeon > details > summary img {
+  display: block;
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+}
