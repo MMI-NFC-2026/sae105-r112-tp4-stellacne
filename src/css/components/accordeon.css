@@ -1,3 +1,5 @@
-/**
-* Accordeon
-*/
+.accordeon {
+  display: flex;
+  gap: 8px;
+}
+
