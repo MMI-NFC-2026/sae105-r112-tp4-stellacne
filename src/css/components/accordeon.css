@@ -29,3 +29,7 @@
   border-color: #0a7;
 }
 
+.accordeon > details::details-content {
+  flex: 0 0 20rem;
+}
+
