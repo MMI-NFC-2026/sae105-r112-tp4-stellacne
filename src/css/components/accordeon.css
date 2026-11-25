@@ -33,3 +33,7 @@
   flex: 0 0 20rem;
 }
 
+.accordeon > details > div {
+  padding: 1rem;
+}
+
