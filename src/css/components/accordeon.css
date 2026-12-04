@@ -1,3 +1,74 @@
-/**
-* Accordeon
-*/
+.accordeon {
+  display: flex;
+  gap: 8px;
+}
+
+.accordeon > details {
+  display: flex;
+  width: 100px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+}
+
+.accordeon > details > summary {
+  flex: 0 0 100px;
+  position: relative;
+  cursor: pointer;
+}
+
+.accordeon > details > summary img {
+  display: block;
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.accordeon > details[open] {
+  width: calc(100px + 20rem);
+  background: #f4fbf8;
+  border-color: #0a7;
+}
+
+.accordeon > details::details-content {
+  flex: 0 0 20rem;
+}
+
+.accordeon > details > div {
+  padding: 1rem;
+}
+
+.accordeon > details {
+  transition: width 0.6s;
+}
+
+.accordeon > details::details-content {
+  transition: content-visibility 0.6s allow-discrete;
+}
+
+.accordeon > details > summary {
+  list-style: none;
+}
+
+.accordeon > details > summary::marker,
+.accordeon > details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordeon > details > summary::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-left: 14px solid white;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.6));
+  transition: transform 0.6s;
+}
+
+.accordeon > details[open] > summary::after {
+  transform: rotate(90deg);
+}
+
+
